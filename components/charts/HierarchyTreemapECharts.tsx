@@ -101,12 +101,6 @@ export const HierarchyTreemapECharts = () => {
         nodeClick: 'zoomToNode',
         breadcrumb: {
           show: true,
-          itemStyle: {
-            color: 'rgba(0,0,0,0.7)',
-            textStyle: {
-              color: '#fff',
-            },
-          },
         },
         label: {
           show: true,
@@ -120,10 +114,8 @@ export const HierarchyTreemapECharts = () => {
         upperLabel: {
           show: true,
           height: 30,
-          textStyle: {
-            fontSize: 16,
-            fontWeight: 'bold',
-          },
+          fontSize: 16,
+          fontWeight: 'bold' as const,
         },
         levels: [
           {
