@@ -1,0 +1,2529 @@
+{
+  "curve": [
+    {
+      "utilization": 0,
+      "borrow_apr": 0.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 1,
+      "borrow_apr": 0.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 2,
+      "borrow_apr": 0.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 3,
+      "borrow_apr": 0.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 4,
+      "borrow_apr": 1.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 5,
+      "borrow_apr": 1.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 6,
+      "borrow_apr": 1.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 7,
+      "borrow_apr": 1.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 8,
+      "borrow_apr": 2.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 9,
+      "borrow_apr": 2.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 10,
+      "borrow_apr": 2.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 11,
+      "borrow_apr": 2.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 12,
+      "borrow_apr": 3.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 13,
+      "borrow_apr": 3.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 14,
+      "borrow_apr": 3.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 15,
+      "borrow_apr": 3.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 16,
+      "borrow_apr": 4.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 17,
+      "borrow_apr": 4.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 18,
+      "borrow_apr": 4.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 19,
+      "borrow_apr": 4.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 20,
+      "borrow_apr": 5.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 21,
+      "borrow_apr": 5.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 22,
+      "borrow_apr": 5.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 23,
+      "borrow_apr": 5.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 24,
+      "borrow_apr": 6.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 25,
+      "borrow_apr": 6.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 26,
+      "borrow_apr": 6.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 27,
+      "borrow_apr": 6.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 28,
+      "borrow_apr": 7.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 29,
+      "borrow_apr": 7.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 30,
+      "borrow_apr": 7.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 31,
+      "borrow_apr": 7.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 32,
+      "borrow_apr": 8.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 33,
+      "borrow_apr": 8.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 34,
+      "borrow_apr": 8.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 35,
+      "borrow_apr": 8.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 36,
+      "borrow_apr": 9.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 37,
+      "borrow_apr": 9.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 38,
+      "borrow_apr": 9.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 39,
+      "borrow_apr": 9.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 40,
+      "borrow_apr": 10.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 41,
+      "borrow_apr": 10.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 42,
+      "borrow_apr": 10.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 43,
+      "borrow_apr": 10.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 44,
+      "borrow_apr": 11.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 45,
+      "borrow_apr": 11.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 46,
+      "borrow_apr": 11.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 47,
+      "borrow_apr": 11.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 48,
+      "borrow_apr": 12.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 49,
+      "borrow_apr": 12.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 50,
+      "borrow_apr": 12.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 51,
+      "borrow_apr": 12.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 52,
+      "borrow_apr": 13.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 53,
+      "borrow_apr": 13.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 54,
+      "borrow_apr": 13.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 55,
+      "borrow_apr": 13.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 56,
+      "borrow_apr": 14.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 57,
+      "borrow_apr": 14.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 58,
+      "borrow_apr": 14.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 59,
+      "borrow_apr": 14.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 60,
+      "borrow_apr": 15.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 61,
+      "borrow_apr": 15.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 62,
+      "borrow_apr": 16.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 63,
+      "borrow_apr": 17.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 64,
+      "borrow_apr": 18.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 65,
+      "borrow_apr": 18.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 66,
+      "borrow_apr": 19.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 67,
+      "borrow_apr": 20.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 68,
+      "borrow_apr": 21.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 69,
+      "borrow_apr": 21.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 70,
+      "borrow_apr": 22.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 71,
+      "borrow_apr": 23.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 72,
+      "borrow_apr": 24.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 73,
+      "borrow_apr": 24.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 74,
+      "borrow_apr": 25.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 75,
+      "borrow_apr": 26.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 76,
+      "borrow_apr": 27.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 77,
+      "borrow_apr": 27.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 78,
+      "borrow_apr": 28.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 79,
+      "borrow_apr": 29.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 80,
+      "borrow_apr": 30.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 81,
+      "borrow_apr": 30.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 82,
+      "borrow_apr": 31.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 83,
+      "borrow_apr": 32.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 84,
+      "borrow_apr": 33.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 85,
+      "borrow_apr": 33.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 86,
+      "borrow_apr": 34.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 87,
+      "borrow_apr": 35.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 88,
+      "borrow_apr": 36.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 89,
+      "borrow_apr": 36.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 90,
+      "borrow_apr": 37.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 91,
+      "borrow_apr": 38.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 92,
+      "borrow_apr": 39.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 93,
+      "borrow_apr": 39.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 94,
+      "borrow_apr": 40.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 95,
+      "borrow_apr": 41.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 96,
+      "borrow_apr": 42.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 97,
+      "borrow_apr": 42.75,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 98,
+      "borrow_apr": 43.5,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 99,
+      "borrow_apr": 44.25,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 100,
+      "borrow_apr": 45.0,
+      "tier": "Tier 1"
+    },
+    {
+      "utilization": 0,
+      "borrow_apr": 0.5,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 1,
+      "borrow_apr": 0.7917,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 2,
+      "borrow_apr": 1.0833,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 3,
+      "borrow_apr": 1.375,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 4,
+      "borrow_apr": 1.6667,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 5,
+      "borrow_apr": 1.9583,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 6,
+      "borrow_apr": 2.25,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 7,
+      "borrow_apr": 2.5417,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 8,
+      "borrow_apr": 2.8333,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 9,
+      "borrow_apr": 3.125,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 10,
+      "borrow_apr": 3.4167,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 11,
+      "borrow_apr": 3.7083,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 12,
+      "borrow_apr": 4.0,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 13,
+      "borrow_apr": 4.2917,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 14,
+      "borrow_apr": 4.5833,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 15,
+      "borrow_apr": 4.875,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 16,
+      "borrow_apr": 5.1667,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 17,
+      "borrow_apr": 5.4583,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 18,
+      "borrow_apr": 5.75,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 19,
+      "borrow_apr": 6.0417,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 20,
+      "borrow_apr": 6.3333,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 21,
+      "borrow_apr": 6.625,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 22,
+      "borrow_apr": 6.9167,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 23,
+      "borrow_apr": 7.2083,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 24,
+      "borrow_apr": 7.5,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 25,
+      "borrow_apr": 7.7917,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 26,
+      "borrow_apr": 8.0833,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 27,
+      "borrow_apr": 8.375,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 28,
+      "borrow_apr": 8.6667,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 29,
+      "borrow_apr": 8.9583,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 30,
+      "borrow_apr": 9.25,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 31,
+      "borrow_apr": 9.5417,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 32,
+      "borrow_apr": 9.8333,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 33,
+      "borrow_apr": 10.125,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 34,
+      "borrow_apr": 10.4167,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 35,
+      "borrow_apr": 10.7083,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 36,
+      "borrow_apr": 11.0,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 37,
+      "borrow_apr": 11.2917,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 38,
+      "borrow_apr": 11.5833,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 39,
+      "borrow_apr": 11.875,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 40,
+      "borrow_apr": 12.1667,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 41,
+      "borrow_apr": 12.4583,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 42,
+      "borrow_apr": 12.75,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 43,
+      "borrow_apr": 13.0417,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 44,
+      "borrow_apr": 13.3333,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 45,
+      "borrow_apr": 13.625,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 46,
+      "borrow_apr": 13.9167,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 47,
+      "borrow_apr": 14.2083,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 48,
+      "borrow_apr": 14.5,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 49,
+      "borrow_apr": 14.7917,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 50,
+      "borrow_apr": 15.0833,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 51,
+      "borrow_apr": 15.375,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 52,
+      "borrow_apr": 15.6667,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 53,
+      "borrow_apr": 15.9583,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 54,
+      "borrow_apr": 16.25,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 55,
+      "borrow_apr": 16.5417,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 56,
+      "borrow_apr": 16.8333,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 57,
+      "borrow_apr": 17.125,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 58,
+      "borrow_apr": 17.4167,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 59,
+      "borrow_apr": 17.7083,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 60,
+      "borrow_apr": 18.0,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 61,
+      "borrow_apr": 18.925,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 62,
+      "borrow_apr": 19.85,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 63,
+      "borrow_apr": 20.775,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 64,
+      "borrow_apr": 21.7,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 65,
+      "borrow_apr": 22.625,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 66,
+      "borrow_apr": 23.55,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 67,
+      "borrow_apr": 24.475,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 68,
+      "borrow_apr": 25.4,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 69,
+      "borrow_apr": 26.325,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 70,
+      "borrow_apr": 27.25,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 71,
+      "borrow_apr": 28.175,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 72,
+      "borrow_apr": 29.1,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 73,
+      "borrow_apr": 30.025,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 74,
+      "borrow_apr": 30.95,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 75,
+      "borrow_apr": 31.875,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 76,
+      "borrow_apr": 32.8,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 77,
+      "borrow_apr": 33.725,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 78,
+      "borrow_apr": 34.65,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 79,
+      "borrow_apr": 35.575,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 80,
+      "borrow_apr": 36.5,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 81,
+      "borrow_apr": 37.425,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 82,
+      "borrow_apr": 38.35,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 83,
+      "borrow_apr": 39.275,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 84,
+      "borrow_apr": 40.2,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 85,
+      "borrow_apr": 41.125,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 86,
+      "borrow_apr": 42.05,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 87,
+      "borrow_apr": 42.975,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 88,
+      "borrow_apr": 43.9,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 89,
+      "borrow_apr": 44.825,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 90,
+      "borrow_apr": 45.75,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 91,
+      "borrow_apr": 46.675,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 92,
+      "borrow_apr": 47.6,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 93,
+      "borrow_apr": 48.525,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 94,
+      "borrow_apr": 49.45,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 95,
+      "borrow_apr": 50.375,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 96,
+      "borrow_apr": 51.3,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 97,
+      "borrow_apr": 52.225,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 98,
+      "borrow_apr": 53.15,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 99,
+      "borrow_apr": 54.075,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 100,
+      "borrow_apr": 55.0,
+      "tier": "Tier 2"
+    },
+    {
+      "utilization": 0,
+      "borrow_apr": 0.5,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 1,
+      "borrow_apr": 0.875,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 2,
+      "borrow_apr": 1.25,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 3,
+      "borrow_apr": 1.625,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 4,
+      "borrow_apr": 2.0,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 5,
+      "borrow_apr": 2.375,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 6,
+      "borrow_apr": 2.75,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 7,
+      "borrow_apr": 3.125,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 8,
+      "borrow_apr": 3.5,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 9,
+      "borrow_apr": 3.875,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 10,
+      "borrow_apr": 4.25,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 11,
+      "borrow_apr": 4.625,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 12,
+      "borrow_apr": 5.0,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 13,
+      "borrow_apr": 5.375,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 14,
+      "borrow_apr": 5.75,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 15,
+      "borrow_apr": 6.125,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 16,
+      "borrow_apr": 6.5,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 17,
+      "borrow_apr": 6.875,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 18,
+      "borrow_apr": 7.25,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 19,
+      "borrow_apr": 7.625,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 20,
+      "borrow_apr": 8.0,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 21,
+      "borrow_apr": 8.375,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 22,
+      "borrow_apr": 8.75,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 23,
+      "borrow_apr": 9.125,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 24,
+      "borrow_apr": 9.5,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 25,
+      "borrow_apr": 9.875,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 26,
+      "borrow_apr": 10.25,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 27,
+      "borrow_apr": 10.625,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 28,
+      "borrow_apr": 11.0,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 29,
+      "borrow_apr": 11.375,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 30,
+      "borrow_apr": 11.75,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 31,
+      "borrow_apr": 12.125,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 32,
+      "borrow_apr": 12.5,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 33,
+      "borrow_apr": 12.875,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 34,
+      "borrow_apr": 13.25,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 35,
+      "borrow_apr": 13.625,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 36,
+      "borrow_apr": 14.0,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 37,
+      "borrow_apr": 14.375,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 38,
+      "borrow_apr": 14.75,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 39,
+      "borrow_apr": 15.125,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 40,
+      "borrow_apr": 15.5,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 41,
+      "borrow_apr": 15.875,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 42,
+      "borrow_apr": 16.25,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 43,
+      "borrow_apr": 16.625,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 44,
+      "borrow_apr": 17.0,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 45,
+      "borrow_apr": 17.375,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 46,
+      "borrow_apr": 17.75,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 47,
+      "borrow_apr": 18.125,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 48,
+      "borrow_apr": 18.5,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 49,
+      "borrow_apr": 18.875,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 50,
+      "borrow_apr": 19.25,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 51,
+      "borrow_apr": 19.625,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 52,
+      "borrow_apr": 20.0,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 53,
+      "borrow_apr": 20.375,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 54,
+      "borrow_apr": 20.75,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 55,
+      "borrow_apr": 21.125,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 56,
+      "borrow_apr": 21.5,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 57,
+      "borrow_apr": 21.875,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 58,
+      "borrow_apr": 22.25,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 59,
+      "borrow_apr": 22.625,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 60,
+      "borrow_apr": 23.0,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 61,
+      "borrow_apr": 24.05,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 62,
+      "borrow_apr": 25.1,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 63,
+      "borrow_apr": 26.15,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 64,
+      "borrow_apr": 27.2,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 65,
+      "borrow_apr": 28.25,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 66,
+      "borrow_apr": 29.3,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 67,
+      "borrow_apr": 30.35,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 68,
+      "borrow_apr": 31.4,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 69,
+      "borrow_apr": 32.45,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 70,
+      "borrow_apr": 33.5,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 71,
+      "borrow_apr": 34.55,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 72,
+      "borrow_apr": 35.6,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 73,
+      "borrow_apr": 36.65,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 74,
+      "borrow_apr": 37.7,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 75,
+      "borrow_apr": 38.75,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 76,
+      "borrow_apr": 39.8,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 77,
+      "borrow_apr": 40.85,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 78,
+      "borrow_apr": 41.9,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 79,
+      "borrow_apr": 42.95,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 80,
+      "borrow_apr": 44.0,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 81,
+      "borrow_apr": 45.05,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 82,
+      "borrow_apr": 46.1,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 83,
+      "borrow_apr": 47.15,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 84,
+      "borrow_apr": 48.2,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 85,
+      "borrow_apr": 49.25,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 86,
+      "borrow_apr": 50.3,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 87,
+      "borrow_apr": 51.35,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 88,
+      "borrow_apr": 52.4,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 89,
+      "borrow_apr": 53.45,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 90,
+      "borrow_apr": 54.5,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 91,
+      "borrow_apr": 55.55,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 92,
+      "borrow_apr": 56.6,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 93,
+      "borrow_apr": 57.65,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 94,
+      "borrow_apr": 58.7,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 95,
+      "borrow_apr": 59.75,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 96,
+      "borrow_apr": 60.8,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 97,
+      "borrow_apr": 61.85,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 98,
+      "borrow_apr": 62.9,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 99,
+      "borrow_apr": 63.95,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 100,
+      "borrow_apr": 65.0,
+      "tier": "Tier 3"
+    },
+    {
+      "utilization": 0,
+      "borrow_apr": 1.0,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 1,
+      "borrow_apr": 1.45,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 2,
+      "borrow_apr": 1.9,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 3,
+      "borrow_apr": 2.35,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 4,
+      "borrow_apr": 2.8,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 5,
+      "borrow_apr": 3.25,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 6,
+      "borrow_apr": 3.7,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 7,
+      "borrow_apr": 4.15,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 8,
+      "borrow_apr": 4.6,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 9,
+      "borrow_apr": 5.05,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 10,
+      "borrow_apr": 5.5,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 11,
+      "borrow_apr": 5.95,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 12,
+      "borrow_apr": 6.4,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 13,
+      "borrow_apr": 6.85,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 14,
+      "borrow_apr": 7.3,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 15,
+      "borrow_apr": 7.75,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 16,
+      "borrow_apr": 8.2,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 17,
+      "borrow_apr": 8.65,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 18,
+      "borrow_apr": 9.1,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 19,
+      "borrow_apr": 9.55,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 20,
+      "borrow_apr": 10.0,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 21,
+      "borrow_apr": 10.45,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 22,
+      "borrow_apr": 10.9,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 23,
+      "borrow_apr": 11.35,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 24,
+      "borrow_apr": 11.8,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 25,
+      "borrow_apr": 12.25,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 26,
+      "borrow_apr": 12.7,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 27,
+      "borrow_apr": 13.15,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 28,
+      "borrow_apr": 13.6,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 29,
+      "borrow_apr": 14.05,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 30,
+      "borrow_apr": 14.5,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 31,
+      "borrow_apr": 14.95,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 32,
+      "borrow_apr": 15.4,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 33,
+      "borrow_apr": 15.85,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 34,
+      "borrow_apr": 16.3,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 35,
+      "borrow_apr": 16.75,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 36,
+      "borrow_apr": 17.2,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 37,
+      "borrow_apr": 17.65,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 38,
+      "borrow_apr": 18.1,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 39,
+      "borrow_apr": 18.55,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 40,
+      "borrow_apr": 19.0,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 41,
+      "borrow_apr": 19.45,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 42,
+      "borrow_apr": 19.9,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 43,
+      "borrow_apr": 20.35,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 44,
+      "borrow_apr": 20.8,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 45,
+      "borrow_apr": 21.25,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 46,
+      "borrow_apr": 21.7,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 47,
+      "borrow_apr": 22.15,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 48,
+      "borrow_apr": 22.6,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 49,
+      "borrow_apr": 23.05,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 50,
+      "borrow_apr": 23.5,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 51,
+      "borrow_apr": 23.95,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 52,
+      "borrow_apr": 24.4,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 53,
+      "borrow_apr": 24.85,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 54,
+      "borrow_apr": 25.3,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 55,
+      "borrow_apr": 25.75,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 56,
+      "borrow_apr": 26.2,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 57,
+      "borrow_apr": 26.65,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 58,
+      "borrow_apr": 27.1,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 59,
+      "borrow_apr": 27.55,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 60,
+      "borrow_apr": 28.0,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 61,
+      "borrow_apr": 29.05,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 62,
+      "borrow_apr": 30.1,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 63,
+      "borrow_apr": 31.15,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 64,
+      "borrow_apr": 32.2,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 65,
+      "borrow_apr": 33.25,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 66,
+      "borrow_apr": 34.3,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 67,
+      "borrow_apr": 35.35,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 68,
+      "borrow_apr": 36.4,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 69,
+      "borrow_apr": 37.45,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 70,
+      "borrow_apr": 38.5,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 71,
+      "borrow_apr": 39.55,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 72,
+      "borrow_apr": 40.6,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 73,
+      "borrow_apr": 41.65,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 74,
+      "borrow_apr": 42.7,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 75,
+      "borrow_apr": 43.75,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 76,
+      "borrow_apr": 44.8,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 77,
+      "borrow_apr": 45.85,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 78,
+      "borrow_apr": 46.9,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 79,
+      "borrow_apr": 47.95,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 80,
+      "borrow_apr": 49.0,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 81,
+      "borrow_apr": 50.05,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 82,
+      "borrow_apr": 51.1,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 83,
+      "borrow_apr": 52.15,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 84,
+      "borrow_apr": 53.2,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 85,
+      "borrow_apr": 54.25,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 86,
+      "borrow_apr": 55.3,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 87,
+      "borrow_apr": 56.35,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 88,
+      "borrow_apr": 57.4,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 89,
+      "borrow_apr": 58.45,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 90,
+      "borrow_apr": 59.5,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 91,
+      "borrow_apr": 60.55,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 92,
+      "borrow_apr": 61.6,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 93,
+      "borrow_apr": 62.65,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 94,
+      "borrow_apr": 63.7,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 95,
+      "borrow_apr": 64.75,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 96,
+      "borrow_apr": 65.8,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 97,
+      "borrow_apr": 66.85,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 98,
+      "borrow_apr": 67.9,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 99,
+      "borrow_apr": 68.95,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 100,
+      "borrow_apr": 70.0,
+      "tier": "Tier 4"
+    },
+    {
+      "utilization": 0,
+      "borrow_apr": 1.2,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 1,
+      "borrow_apr": 1.7633,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 2,
+      "borrow_apr": 2.3267,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 3,
+      "borrow_apr": 2.89,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 4,
+      "borrow_apr": 3.4533,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 5,
+      "borrow_apr": 4.0167,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 6,
+      "borrow_apr": 4.58,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 7,
+      "borrow_apr": 5.1433,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 8,
+      "borrow_apr": 5.7067,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 9,
+      "borrow_apr": 6.27,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 10,
+      "borrow_apr": 6.8333,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 11,
+      "borrow_apr": 7.3967,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 12,
+      "borrow_apr": 7.96,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 13,
+      "borrow_apr": 8.5233,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 14,
+      "borrow_apr": 9.0867,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 15,
+      "borrow_apr": 9.65,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 16,
+      "borrow_apr": 10.2133,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 17,
+      "borrow_apr": 10.7767,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 18,
+      "borrow_apr": 11.34,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 19,
+      "borrow_apr": 11.9033,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 20,
+      "borrow_apr": 12.4667,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 21,
+      "borrow_apr": 13.03,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 22,
+      "borrow_apr": 13.5933,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 23,
+      "borrow_apr": 14.1567,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 24,
+      "borrow_apr": 14.72,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 25,
+      "borrow_apr": 15.2833,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 26,
+      "borrow_apr": 15.8467,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 27,
+      "borrow_apr": 16.41,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 28,
+      "borrow_apr": 16.9733,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 29,
+      "borrow_apr": 17.5367,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 30,
+      "borrow_apr": 18.1,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 31,
+      "borrow_apr": 18.6633,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 32,
+      "borrow_apr": 19.2267,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 33,
+      "borrow_apr": 19.79,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 34,
+      "borrow_apr": 20.3533,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 35,
+      "borrow_apr": 20.9167,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 36,
+      "borrow_apr": 21.48,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 37,
+      "borrow_apr": 22.0433,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 38,
+      "borrow_apr": 22.6067,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 39,
+      "borrow_apr": 23.17,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 40,
+      "borrow_apr": 23.7333,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 41,
+      "borrow_apr": 24.2967,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 42,
+      "borrow_apr": 24.86,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 43,
+      "borrow_apr": 25.4233,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 44,
+      "borrow_apr": 25.9867,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 45,
+      "borrow_apr": 26.55,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 46,
+      "borrow_apr": 27.1133,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 47,
+      "borrow_apr": 27.6767,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 48,
+      "borrow_apr": 28.24,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 49,
+      "borrow_apr": 28.8033,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 50,
+      "borrow_apr": 29.3667,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 51,
+      "borrow_apr": 29.93,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 52,
+      "borrow_apr": 30.4933,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 53,
+      "borrow_apr": 31.0567,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 54,
+      "borrow_apr": 31.62,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 55,
+      "borrow_apr": 32.1833,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 56,
+      "borrow_apr": 32.7467,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 57,
+      "borrow_apr": 33.31,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 58,
+      "borrow_apr": 33.8733,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 59,
+      "borrow_apr": 34.4367,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 60,
+      "borrow_apr": 35.0,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 61,
+      "borrow_apr": 36.25,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 62,
+      "borrow_apr": 37.5,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 63,
+      "borrow_apr": 38.75,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 64,
+      "borrow_apr": 40.0,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 65,
+      "borrow_apr": 41.25,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 66,
+      "borrow_apr": 42.5,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 67,
+      "borrow_apr": 43.75,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 68,
+      "borrow_apr": 45.0,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 69,
+      "borrow_apr": 46.25,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 70,
+      "borrow_apr": 47.5,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 71,
+      "borrow_apr": 48.75,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 72,
+      "borrow_apr": 50.0,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 73,
+      "borrow_apr": 51.25,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 74,
+      "borrow_apr": 52.5,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 75,
+      "borrow_apr": 53.75,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 76,
+      "borrow_apr": 55.0,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 77,
+      "borrow_apr": 56.25,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 78,
+      "borrow_apr": 57.5,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 79,
+      "borrow_apr": 58.75,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 80,
+      "borrow_apr": 60.0,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 81,
+      "borrow_apr": 61.25,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 82,
+      "borrow_apr": 62.5,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 83,
+      "borrow_apr": 63.75,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 84,
+      "borrow_apr": 65.0,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 85,
+      "borrow_apr": 66.25,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 86,
+      "borrow_apr": 67.5,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 87,
+      "borrow_apr": 68.75,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 88,
+      "borrow_apr": 70.0,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 89,
+      "borrow_apr": 71.25,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 90,
+      "borrow_apr": 72.5,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 91,
+      "borrow_apr": 73.75,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 92,
+      "borrow_apr": 75.0,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 93,
+      "borrow_apr": 76.25,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 94,
+      "borrow_apr": 77.5,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 95,
+      "borrow_apr": 78.75,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 96,
+      "borrow_apr": 80.0,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 97,
+      "borrow_apr": 81.25,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 98,
+      "borrow_apr": 82.5,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 99,
+      "borrow_apr": 83.75,
+      "tier": "Tier 5"
+    },
+    {
+      "utilization": 100,
+      "borrow_apr": 85.0,
+      "tier": "Tier 5"
+    }
+  ]
+}

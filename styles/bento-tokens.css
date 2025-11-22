@@ -1,0 +1,39 @@
+/* /styles/bento-tokens.css */
+/* This sits on top of your existing CSSBENTO and maps akui → bento */
+
+:root {
+  /* Brand colors - 4 primary colors from brand palette */
+  --bento-primary: #0074ff;           /* Blue */
+  --bento-primary-soft: rgba(0, 116, 255, 0.08);
+  --bento-accent-red: #FF5722;        /* Red */
+  --bento-accent-yellow: #FFC107;     /* Yellow */
+  --bento-accent-green: #00C853;      /* Green */
+
+  /* Surfaces */
+  --bento-bg-page: var(--akui-bg-surface-default, #ffffff);
+  --bento-bg-muted: #f8f8f8;
+  --bento-bg-card: var(--akui-bg-surface-subtle, #f3f3f4);
+
+  /* Borders */
+  --bento-border-subtle: #ececed;
+  --bento-border-strong: #d1d5db;
+
+  /* Text */
+  --bento-text-primary: var(--akui-fg-primary, #000000e0);
+  --bento-text-secondary: var(--akui-fg-secondary, #00000099);
+  --bento-text-muted: var(--akui-fg-tertiary, #00000073);
+  --bento-text-on-primary: #ffffff;
+
+  /* Radius + shadow */
+  --bento-radius-card: var(--akui-border-radius-base, 16px);
+  --bento-radius-pill: 9999px;
+  --bento-shadow-card: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  /* Chart palette - using 4 brand colors consistently */
+  --bento-chart-1: var(--bento-primary);          /* Blue */
+  --bento-chart-2: var(--bento-accent-yellow);    /* Yellow */
+  --bento-chart-3: var(--bento-accent-red);       /* Red */
+  --bento-chart-4: var(--bento-accent-green);     /* Green */
+  --bento-chart-5: var(--bento-primary);          /* Blue (repeat) */
+  --bento-chart-6: var(--bento-accent-yellow);    /* Yellow (repeat) */
+}
