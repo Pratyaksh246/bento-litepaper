@@ -2,70 +2,95 @@
 
 import { useState, useMemo } from 'react';
 
-interface CompartmentData {
+interface CompartmentConfig {
   name: string;
-  allocation: number; // percentage
-  dailyVolume: number;
-  utilization: number;
-  borrowAPR: number;
-  avgLeverage: number;
+  allocation: number; // percentage of total pool
 }
 
-const DEFAULT_COMPARTMENTS: CompartmentData[] = [
-  { name: 'Sports', allocation: 40, dailyVolume: 500000, utilization: 0.1137, borrowAPR: 3.67, avgLeverage: 10.625 },
-  { name: 'Politics', allocation: 30, dailyVolume: 385000, utilization: 0.1179, borrowAPR: 3.93, avgLeverage: 12 },
-  { name: 'Crypto', allocation: 20, dailyVolume: 215000, utilization: 0.0993, borrowAPR: 3.31, avgLeverage: 12.5 },
-  { name: 'Culture', allocation: 10, dailyVolume: 47500, utilization: 0.0415, borrowAPR: 1.38, avgLeverage: 8 },
+const COMPARTMENTS: CompartmentConfig[] = [
+  { name: 'Sports', allocation: 40 },
+  { name: 'Politics', allocation: 30 },
+  { name: 'Crypto', allocation: 20 },
+  { name: 'Culture', allocation: 10 },
 ];
+
+// Calculate borrow APR based on utilization using kinked curve
+function calculateBorrowAPR(utilization: number): number {
+  // Kinked interest rate curve (simplified from COMB Pool model)
+  if (utilization <= 0.1) return 5.0;  // 0-10%: 5% APR
+  if (utilization <= 0.3) return 5.0 + (utilization - 0.1) * 50; // 10-30%: 5-15% APR
+  if (utilization <= 0.5) return 15.0 + (utilization - 0.3) * 75; // 30-50%: 15-30% APR
+  if (utilization <= 0.7) return 30.0 + (utilization - 0.5) * 100; // 50-70%: 30-50% APR
+  return 50.0 + (utilization - 0.7) * 100; // 70-100%: 50-80% APR
+}
 
 export function FeeProjectionSimulator() {
   const [totalPoolSize, setTotalPoolSize] = useState(10000000); // $10M
-  const [tradingFeeRate, setTradingFeeRate] = useState(0.001); // 0.1%
-  const [houseEdge, setHouseEdge] = useState(0.70); // 70% of traders lose
-  const [volumeMultiplier, setVolumeMultiplier] = useState(1.0); // Scale volumes
+  const [volumeToLiquidityRatio, setVolumeToLiquidityRatio] = useState(0.20); // 20%
+  const [tradingFeeRate, setTradingFeeRate] = useState(0.002); // 0.2%
+  const [traderLossRate, setTraderLossRate] = useState(0.80); // 80% of traders lose
+  const avgLeverage = 6; // Fixed at 6x
 
   const projections = useMemo(() => {
-    return DEFAULT_COMPARTMENTS.map(comp => {
+    return COMPARTMENTS.map(comp => {
+      // 1. Calculate compartment liquidity
       const liquidity = (totalPoolSize * comp.allocation) / 100;
-      const dailyVolume = comp.dailyVolume * volumeMultiplier;
-      const borrowedCapital = liquidity * comp.utilization;
 
-      // Daily fees
-      const dailyBorrowFee = (borrowedCapital * comp.borrowAPR / 100) / 365;
-      const dailyTradingFee = dailyVolume * tradingFeeRate;
-      const dailyCollateral = dailyVolume / comp.avgLeverage;
+      // 2. Daily volume = % of liquidity
+      const dailyVolume = liquidity * volumeToLiquidityRatio;
 
-      // Monthly projections (30 days)
+      // 3. Collateral and borrowed capital
+      const dailyCollateral = dailyVolume / avgLeverage;
+      const borrowedCapital = dailyVolume - dailyCollateral;
+
+      // 4. Utilization
+      const utilization = borrowedCapital / liquidity;
+
+      // 5. Borrow APR based on utilization
+      const borrowAPR = calculateBorrowAPR(utilization);
+
+      // 6. Daily borrow fees
+      const dailyBorrowFee = (borrowAPR / 100 * borrowedCapital) / 365;
+
+      // 7. Daily trading fees (on notional = collateral * leverage = dailyVolume)
+      const dailyTradingFee = tradingFeeRate * dailyVolume;
+
+      // 8. Monthly trader PnL
       const monthlyCollateral = dailyCollateral * 30;
-      const monthlyTraderLoss = monthlyCollateral * houseEdge;
-      const monthlyBorrowFee = dailyBorrowFee * 30;
-      const monthlyTradingFee = dailyTradingFee * 30;
+      // 80% lose all collateral → LP gains
+      const lpGainFromLosers = monthlyCollateral * traderLossRate;
+      // 20% win with 3x cap → LP loses (capped)
+      const lpLossFromWinners = monthlyCollateral * (1 - traderLossRate) * 3;
+      const monthlyNetTraderPnL = lpGainFromLosers - lpLossFromWinners;
 
-      // Annual projections (365 days)
+      // Annual projections
       const annualBorrowFee = dailyBorrowFee * 365;
       const annualTradingFee = dailyTradingFee * 365;
-      const annualTraderLoss = monthlyTraderLoss * 12;
+      const annualNetTraderPnL = monthlyNetTraderPnL * 12;
 
-      const totalLPRevenue = annualBorrowFee + annualTradingFee + annualTraderLoss;
+      const totalLPRevenue = annualBorrowFee + annualTradingFee + annualNetTraderPnL;
       const lpAPY = (totalLPRevenue / liquidity) * 100;
 
       return {
-        ...comp,
+        name: comp.name,
+        allocation: comp.allocation,
         liquidity,
         dailyVolume,
+        dailyCollateral,
+        borrowedCapital,
+        utilization,
+        borrowAPR,
         dailyBorrowFee,
         dailyTradingFee,
-        monthlyBorrowFee,
-        monthlyTradingFee,
-        monthlyTraderLoss,
+        monthlyNetTraderPnL,
         annualBorrowFee,
         annualTradingFee,
-        annualTraderLoss,
+        annualNetTraderPnL,
         totalLPRevenue,
         lpAPY
       };
     });
-  }, [totalPoolSize, tradingFeeRate, houseEdge, volumeMultiplier]);
+  }, [totalPoolSize, volumeToLiquidityRatio, tradingFeeRate, traderLossRate]);
 
   const totals = useMemo(() => {
     return {
@@ -73,7 +98,7 @@ export function FeeProjectionSimulator() {
       dailyTrading: projections.reduce((sum, p) => sum + p.dailyTradingFee, 0),
       annualBorrow: projections.reduce((sum, p) => sum + p.annualBorrowFee, 0),
       annualTrading: projections.reduce((sum, p) => sum + p.annualTradingFee, 0),
-      annualTraderLoss: projections.reduce((sum, p) => sum + p.annualTraderLoss, 0),
+      annualTraderPnL: projections.reduce((sum, p) => sum + p.annualNetTraderPnL, 0),
       totalRevenue: projections.reduce((sum, p) => sum + p.totalLPRevenue, 0),
       avgAPY: (projections.reduce((sum, p) => sum + p.lpAPY * p.liquidity, 0)) / totalPoolSize
     };
@@ -117,11 +142,11 @@ export function FeeProjectionSimulator() {
         </div>
 
         <div className="bg-amber-50 dark:bg-amber-900/20 rounded-lg p-4">
-          <div className="text-sm text-gray-600 dark:text-gray-400">House Edge</div>
+          <div className="text-sm text-gray-600 dark:text-gray-400">Leverage</div>
           <div className="text-2xl font-bold text-amber-600 dark:text-amber-400">
-            {(houseEdge * 100).toFixed(0)}%
+            {avgLeverage}x
           </div>
-          <div className="text-xs text-gray-500">Trader loss rate</div>
+          <div className="text-xs text-gray-500">Fixed leverage</div>
         </div>
       </div>
 
@@ -144,15 +169,15 @@ export function FeeProjectionSimulator() {
 
         <div className="space-y-2">
           <label className="text-sm font-medium text-gray-700 dark:text-gray-300">
-            Volume Multiplier: {volumeMultiplier.toFixed(1)}x
+            Daily Volume / Liquidity: {(volumeToLiquidityRatio * 100).toFixed(0)}%
           </label>
           <input
             type="range"
-            min="0.1"
-            max="5"
-            step="0.1"
-            value={volumeMultiplier}
-            onChange={(e) => setVolumeMultiplier(Number(e.target.value))}
+            min="0.05"
+            max="0.5"
+            step="0.05"
+            value={volumeToLiquidityRatio}
+            onChange={(e) => setVolumeToLiquidityRatio(Number(e.target.value))}
             className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer dark:bg-gray-700"
           />
         </div>
@@ -163,9 +188,9 @@ export function FeeProjectionSimulator() {
           </label>
           <input
             type="range"
-            min="0.0005"
+            min="0.001"
             max="0.005"
-            step="0.0001"
+            step="0.0005"
             value={tradingFeeRate}
             onChange={(e) => setTradingFeeRate(Number(e.target.value))}
             className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer dark:bg-gray-700"
@@ -174,15 +199,15 @@ export function FeeProjectionSimulator() {
 
         <div className="space-y-2">
           <label className="text-sm font-medium text-gray-700 dark:text-gray-300">
-            House Edge: {(houseEdge * 100).toFixed(0)}%
+            Trader Loss Rate: {(traderLossRate * 100).toFixed(0)}%
           </label>
           <input
             type="range"
             min="0.5"
             max="0.9"
-            step="0.01"
-            value={houseEdge}
-            onChange={(e) => setHouseEdge(Number(e.target.value))}
+            step="0.05"
+            value={traderLossRate}
+            onChange={(e) => setTraderLossRate(Number(e.target.value))}
             className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer dark:bg-gray-700"
           />
         </div>
@@ -196,7 +221,8 @@ export function FeeProjectionSimulator() {
               <th className="text-left p-2">Compartment</th>
               <th className="text-right p-2">Liquidity</th>
               <th className="text-right p-2">Daily Vol</th>
-              <th className="text-right p-2">Daily Fees</th>
+              <th className="text-right p-2">Utilization</th>
+              <th className="text-right p-2">Borrow APR</th>
               <th className="text-right p-2">Annual Revenue</th>
               <th className="text-right p-2">LP APY</th>
             </tr>
@@ -207,7 +233,8 @@ export function FeeProjectionSimulator() {
                 <td className="p-2 font-medium">{proj.name}</td>
                 <td className="text-right p-2">${(proj.liquidity / 1000000).toFixed(1)}M</td>
                 <td className="text-right p-2">${(proj.dailyVolume / 1000).toFixed(0)}k</td>
-                <td className="text-right p-2">${(proj.dailyBorrowFee + proj.dailyTradingFee).toFixed(0)}</td>
+                <td className="text-right p-2">{(proj.utilization * 100).toFixed(1)}%</td>
+                <td className="text-right p-2">{proj.borrowAPR.toFixed(1)}%</td>
                 <td className="text-right p-2 font-semibold">${(proj.totalLPRevenue / 1000000).toFixed(2)}M</td>
                 <td className="text-right p-2 font-bold text-green-600 dark:text-green-400">
                   {proj.lpAPY.toFixed(1)}%
@@ -218,7 +245,8 @@ export function FeeProjectionSimulator() {
               <td className="p-2">TOTAL</td>
               <td className="text-right p-2">${(totalPoolSize / 1000000).toFixed(1)}M</td>
               <td className="text-right p-2">-</td>
-              <td className="text-right p-2">${(totals.dailyBorrow + totals.dailyTrading).toFixed(0)}</td>
+              <td className="text-right p-2">-</td>
+              <td className="text-right p-2">-</td>
               <td className="text-right p-2">${(totals.totalRevenue / 1000000).toFixed(2)}M</td>
               <td className="text-right p-2 text-green-600 dark:text-green-400">
                 {totals.avgAPY.toFixed(1)}%
@@ -236,7 +264,7 @@ export function FeeProjectionSimulator() {
             ${(totals.annualBorrow / 1000).toFixed(1)}k/year
           </div>
           <div className="text-xs text-gray-500">
-            {((totals.annualBorrow / totals.totalRevenue) * 100).toFixed(1)}% of revenue
+            {totals.totalRevenue > 0 ? ((totals.annualBorrow / totals.totalRevenue) * 100).toFixed(1) : '0'}% of revenue
           </div>
         </div>
 
@@ -246,26 +274,26 @@ export function FeeProjectionSimulator() {
             ${(totals.annualTrading / 1000).toFixed(1)}k/year
           </div>
           <div className="text-xs text-gray-500">
-            {((totals.annualTrading / totals.totalRevenue) * 100).toFixed(1)}% of revenue
+            {totals.totalRevenue > 0 ? ((totals.annualTrading / totals.totalRevenue) * 100).toFixed(1) : '0'}% of revenue
           </div>
         </div>
 
         <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-4">
-          <div className="text-sm text-gray-600 dark:text-gray-400 mb-2">Trader Losses</div>
+          <div className="text-sm text-gray-600 dark:text-gray-400 mb-2">Net Trader PnL</div>
           <div className="text-lg font-bold text-gray-900 dark:text-gray-100">
-            ${(totals.annualTraderLoss / 1000000).toFixed(2)}M/year
+            ${totals.annualTraderPnL >= 0 ? '' : '-'}${Math.abs(totals.annualTraderPnL / 1000000).toFixed(2)}M/year
           </div>
           <div className="text-xs text-gray-500">
-            {((totals.annualTraderLoss / totals.totalRevenue) * 100).toFixed(1)}% of revenue
+            {totals.totalRevenue > 0 ? ((Math.abs(totals.annualTraderPnL) / totals.totalRevenue) * 100).toFixed(1) : '0'}% of revenue
           </div>
         </div>
       </div>
 
       {/* Info */}
       <div className="text-xs text-gray-600 dark:text-gray-400 space-y-1">
-        <p><strong>Revenue Sources:</strong> Borrow fees from leverage, trading fees on volume, and house edge (% of traders who lose)</p>
-        <p><strong>Based on:</strong> Real COMB Pool simulation data with 0.5% of Polymarket volume assumption</p>
-        <p><strong>LP Distribution:</strong> Total revenue shown is before protocol fees (typically 60% goes to LPs)</p>
+        <p><strong>Model:</strong> Daily volume = {(volumeToLiquidityRatio * 100).toFixed(0)}% of liquidity | Fixed {avgLeverage}x leverage | {(traderLossRate * 100).toFixed(0)}% trader loss rate</p>
+        <p><strong>Calculations:</strong> Borrowed = Volume - (Volume/{avgLeverage}) | Utilization drives borrow APR via kinked curve | Winners capped at 3x collateral</p>
+        <p><strong>Note:</strong> Total revenue shown is before protocol fees (typically 60% goes to LPs)</p>
       </div>
     </div>
   );
