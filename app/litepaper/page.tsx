@@ -1223,31 +1223,31 @@ Equity at liquidation E = 485 - 480 = 5 (≤ 5.0505 threshold)</code></pre>
                   <td>Volume</td>
                   <td>$7M</td>
                   <td>$210M</td>
-                  <td>$2.5B</td>
+                  <td>$2.56B</td>
                 </tr>
                 <tr>
                   <td>Borrow Fees (15% avg)</td>
                   <td>$75k</td>
                   <td>$2.25M</td>
-                  <td>$27M</td>
+                  <td>$27.4M</td>
                 </tr>
                 <tr>
                   <td>Trading Fees (0.3% avg)</td>
                   <td>$21k</td>
                   <td>$630k</td>
-                  <td>$7.6M</td>
+                  <td>$7.7M</td>
                 </tr>
                 <tr>
                   <td>Total Revenue</td>
                   <td>$96k</td>
                   <td>$2.88M</td>
-                  <td>$34.6M</td>
+                  <td>$35M</td>
                 </tr>
                 <tr>
                   <td>LP Distribution (60%)</td>
                   <td>$57.6k</td>
                   <td>$1.73M</td>
-                  <td>$20.8M</td>
+                  <td>$21M</td>
                 </tr>
               </tbody>
             </table>
