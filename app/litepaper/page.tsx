@@ -4,7 +4,6 @@ import Image from 'next/image';
 import { TwoPriceSimulator } from '@/components/simulators/TwoPriceSimulator';
 import { COMBPoolSimulator } from '@/components/simulators/COMBPoolSimulator';
 import { LeverageDecayVisualizer } from '@/components/simulators/LeverageDecayVisualizer';
-import { FeeProjectionSimulator } from '@/components/simulators/FeeProjectionSimulator';
 import { InterestRateCurveECharts } from '@/components/charts/InterestRateCurveECharts';
 import { CompartmentBarChartClient } from '@/components/charts/CompartmentBarChartClient';
 import { RebalancingTimelineECharts } from '@/components/charts/RebalancingTimelineECharts';
@@ -1253,11 +1252,6 @@ Equity at liquidation E = 485 - 480 = 5 (≤ 5.0505 threshold)</code></pre>
               </tbody>
             </table>
             <p className="text-sm text-gray-600 dark:text-gray-400 mt-3"><strong>LP Returns:</strong> With $100M TVL, LPs earn ~20% base APY before trader losses</p>
-          </div>
-
-          {/* Fee Projection Simulator */}
-          <div className="not-prose my-8">
-            <FeeProjectionSimulator />
           </div>
         </section>
 
