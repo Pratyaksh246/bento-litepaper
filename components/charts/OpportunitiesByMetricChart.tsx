@@ -30,7 +30,7 @@ export const OpportunitiesByMetricChart = () => {
     async function fetchData() {
       try {
         const response = await fetch(
-          `https://bento-pratyaksh-app.vercel.app/api/opportunities?limit=12&sort=${metric}`
+          `https://bento-pratyaksh-app.vercel.app/api/v2/opportunities?limit=12&sort=${metric}`
         );
         if (!response.ok) throw new Error('Failed to fetch');
         const result: OpportunitiesResponse = await response.json();

@@ -69,48 +69,48 @@ export default function LitepaperPage() {
           </div>
 
           <div className="mb-6">
-            <h3 className="text-xl font-bold mb-3">1.2 Why It Matters</h3>
+            <h3 className="text-xl font-bold mb-3">1.2 Key Differentiators</h3>
             <p className="text-gray-700 dark:text-gray-300 mb-4">
-              Long-tail narratives don't fit orderbooks or generic AMMs. Bento scales them with:
+              Traditional market structures (orderbooks, unified AMMs) face liquidity fragmentation and cross-contamination risk when applied to long-tail narratives. Bento addresses these challenges through:
             </p>
             <ol className="list-decimal list-inside space-y-2 text-gray-700 dark:text-gray-300">
-              <li><strong>Isolated LP compartments</strong> - Risk doesn't spread between categories</li>
-              <li><strong>Oracle-tethered PnL & liquidations</strong> - External pricing prevents manipulation</li>
-              <li><strong>Programmable fees/guardrails</strong> - Dynamic protection during crowd events</li>
+              <li><strong>Compartmentalized liquidity pools</strong> - Losses in one category do not affect others</li>
+              <li><strong>Oracle-based pricing and settlement</strong> - External price feeds reduce manipulation risk</li>
+              <li><strong>Dynamic risk parameters</strong> - Adjustable safeguards respond to utilization and volatility</li>
             </ol>
           </div>
 
           <div className="mb-6">
-            <h3 className="text-xl font-bold mb-3">1.3 How It Works</h3>
+            <h3 className="text-xl font-bold mb-3">1.3 System Architecture</h3>
             <ul className="list-disc list-inside space-y-2 text-gray-700 dark:text-gray-300">
-              <li><strong>Creation:</strong> Curators/creators list markets (e.g., "Will Ferrari finish double-podium at Monza?") or launch entity tokens.</li>
-              <li><strong>Pricing:</strong> Entries/exits fill at an execution price that includes spreads & stress premiums; PnL/liquidations use an oracle TWAP mark.</li>
-              <li><strong>Risk Engine:</strong> The COMB Pool allocates LP USDC across compartments; parameters (leverage caps, maintenance, ADL, circuit breakers) are per-compartment.</li>
-              <li><strong>Settlement:</strong> Fast settle from primary oracles; disputes use a bounded, bond-backed process with fallback tiers.</li>
+              <li><strong>Market Creation:</strong> Permissionless market initialization by curators and creators; outcomes must be objectively verifiable.</li>
+              <li><strong>Pricing Mechanism:</strong> Dual-price system: execution prices include dynamic spreads; mark-to-market and liquidations reference external oracle TWAPs.</li>
+              <li><strong>Risk Management:</strong> COMB Pool allocates capital across category-specific compartments; each compartment maintains independent risk parameters (leverage limits, maintenance margins, ADL triggers, circuit breakers).</li>
+              <li><strong>Resolution:</strong> Primary resolution via established oracles; disputes resolved through bond-backed arbitration with tiered fallback mechanisms.</li>
             </ul>
           </div>
 
           <div className="overflow-x-auto">
-            <h3 className="text-xl font-bold mb-3">1.4 Who Benefits</h3>
+            <h3 className="text-xl font-bold mb-3">1.4 Participant Value Propositions</h3>
             <table>
               <thead>
                 <tr>
                   <th>Participant</th>
-                  <th>Benefit</th>
+                  <th>Value Proposition</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td>Traders</td>
-                  <td>Clean leverage on narratives with transparent liquidation logic</td>
+                  <td>Leveraged exposure to prediction markets with defined liquidation parameters and external oracle pricing</td>
                 </tr>
                 <tr>
                   <td>Creators/Curators</td>
-                  <td>Earn fee shares from market flow</td>
+                  <td>Revenue sharing from trading volume on markets they create or manage</td>
                 </tr>
                 <tr>
-                  <td>LPs</td>
-                  <td>Compartmentalized exposure with policy-driven protections</td>
+                  <td>Liquidity Providers</td>
+                  <td>Yield from borrow fees and trading activity; risk isolated by category compartment</td>
                 </tr>
               </tbody>
             </table>
@@ -121,33 +121,33 @@ export default function LitepaperPage() {
         <section id="abstract" className="mb-16">
           <h2>2. Abstract</h2>
           <p>
-            Bento is a social-native prediction and trading protocol that enables two core functions within a single application:
+            Bento is a prediction and trading protocol combining two layers within a unified platform:
           </p>
 
-          <h3>2.1 Express Conviction Socially</h3>
+          <h3>2.1 Social Prediction Layer</h3>
           <p>
-            Anyone can create, trade, and stake markets around narratives they care about:
+            The platform enables permissionless market creation for verifiable outcomes across multiple categories:
           </p>
           <ul>
-            <li>Athletes, teams, politicians, creators</li>
-            <li>Tech events, cultural moments</li>
-            <li>Corporate earnings, macro announcements</li>
+            <li>Sports: Athletes, teams, match outcomes, performance metrics</li>
+            <li>Culture: Creators, entertainment events, social trends</li>
+            <li>Finance: Corporate earnings, macroeconomic releases, token listings</li>
           </ul>
           <p>
-            These <strong>Narrative Markets</strong> are fast, <strong>permissionless</strong>, and feel like a social product, not an institutional exchange. Markets settle as events occur.
+            These <strong>Narrative Markets</strong> use permissionless creation and rapid settlement mechanisms. Resolution occurs as underlying events conclude, using a multi-tiered oracle system.
           </p>
 
-          <h3>2.2 Put Serious Size Behind Conviction</h3>
+          <h3>2.2 Leveraged Trading Layer</h3>
           <p>
-            High-signal markets are elevated to <strong>leveraged prediction markets</strong>. Users can:
+            Markets meeting liquidity and oracle criteria are upgraded to support leveraged trading. Participants can:
           </p>
           <ul>
-            <li>Post collateral and choose YES or NO</li>
-            <li>Select leverage (up to 30x in the safest tiers)</li>
-            <li>Open positions that behave like perpetual exposure to narratives</li>
+            <li>Post collateral and take directional positions (YES/NO)</li>
+            <li>Apply leverage multipliers (maximum 30x for lowest-risk categories)</li>
+            <li>Maintain positions with perpetual-style exposure until resolution or liquidation</li>
           </ul>
           <p>
-            The notional above posted collateral is borrowed from the <strong>COMB Pool</strong> - a margin engine that acts as counterparty similar to perpetual DEXs, but with critical differences:
+            Notional exposure beyond posted collateral is sourced from the <strong>COMB Pool</strong>, a compartmentalized liquidity engine that functions as the counterparty. Key architectural differences from traditional perpetual platforms:
           </p>
 
           <div className="overflow-x-auto not-prose my-6">
@@ -180,37 +180,37 @@ export default function LitepaperPage() {
             </table>
           </div>
 
-          <h3>2.3 Why This Dual Structure Matters</h3>
-          <p><strong>Current Market Failures:</strong></p>
+          <h3>2.3 Architectural Rationale</h3>
+          <p><strong>Limitations of Existing Models:</strong></p>
           <ul>
-            <li>Prediction markets today split between fun social speculation (no size) and serious financial speculation (no culture)</li>
-            <li>Orderbook-based leveraged prediction markets require expensive per-market liquidity</li>
-            <li>Single-pool lending models (CDP style) concentrate systemic risk unacceptably for narrative markets where information can reprice outcomes from 20% to 99% instantly</li>
+            <li>Binary choice: Current platforms either offer social/viral markets with limited capital efficiency, or institutional leverage products with restricted market creation</li>
+            <li>Liquidity fragmentation: Orderbook-based leveraged prediction markets require dedicated liquidity per instrument, creating scaling constraints</li>
+            <li>Undifferentiated risk: Unified pool models (CDP-style) expose all LPs to correlated shocks across uncorrelated categories; narrative markets can experience probability repricing from 20% to 99% on single information releases</li>
           </ul>
 
-          <p><strong>Bento's Solution:</strong></p>
+          <p><strong>Design Solutions:</strong></p>
           <ul>
-            <li><strong>Permissionless Creation:</strong> Socially viral market creation with incentive loops for Curators, Creators, and Traders</li>
-            <li><strong>Compartmentalized Liquidity:</strong> COMB pool underwrites leveraged narratives while isolating blowups</li>
-            <li><strong>External Oracle Pricing:</strong> Leverage from established venues (Polymarket/Kalshi) without bootstrapping orderbook liquidity</li>
+            <li><strong>Permissionless Market Creation:</strong> Low-friction onboarding for market creators; incentive alignment through fee sharing for curators, creators, and early participants</li>
+            <li><strong>Compartmentalized Liquidity:</strong> Category-specific capital allocation isolates losses; one vertical's failure does not cascade to others</li>
+            <li><strong>External Price Oracles:</strong> Pricing derived from established prediction venues (Polymarket/Kalshi) reduces need for internal liquidity bootstrapping and manipulation surface area</li>
           </ul>
 
-          <p>This architecture unifies: Culture, Social coordination, Financially meaningful leverage, and Compartment/Vertical risk management.</p>
+          <p>This dual-layer structure enables: permissionless narrative market creation, meaningful leverage access for traders, and isolated risk management per category.</p>
         </section>
 
         {/* Why Bento Exists */}
         <section id="why" className="mb-16">
-          <h2>3. Why Bento Exists</h2>
+          <h2>3. Market Context and Opportunity</h2>
 
-          <h3>3.1 Prediction Markets Today Are Incomplete</h3>
+          <h3>3.1 Existing Market Coverage Constraints</h3>
           <p>
-            The current wave of prediction platforms proved that markets can be better at aggregating truth than pundits, pollsters, or sentiment snapshots. The idea is simple: a price is a live consensus probability. And that price incorporates local, private, distributed information that no single expert has.
+            Recent prediction market platforms have demonstrated that decentralized price discovery can aggregate distributed information more efficiently than centralized forecasting methods. The mechanism is straightforward: market prices represent live consensus probabilities incorporating diverse participant knowledge.
           </p>
           <p>
-            But even as prediction markets have exploded in volume and cultural visibility, they still mostly cover: Presidential elections, Headline economic releases, Major sports outcomes, and Certain high-profile corporate or geopolitical events.
+            However, despite recent volume growth, current platforms concentrate on a narrow subset of potential markets: national elections, major economic data releases, tier-one sporting events, and select corporate/geopolitical outcomes.
           </p>
           <p>
-            What's missing is everything else. Most of what people actually argue about or obsess over never shows up in traditional prediction markets, because those platforms don't scale down to millions of micro-moments.
+            This coverage gap represents a structural limitation: traditional prediction platforms do not economically scale to support high-frequency, lower-liquidity markets across the long tail of verifiable outcomes.
           </p>
 
           {/* Visual 1 - Market Category Hierarchy */}
@@ -228,31 +228,31 @@ export default function LitepaperPage() {
             <TopEntitiesMindshareTable />
           </div>
 
-          <h3>3.2 Social Coordination Already Is a Market - It's Just Off-Chain</h3>
+          <h3>3.2 Informal Prediction Activity in Social Platforms</h3>
           <p>
-            Group chats, crypto Twitter, Telegram alpha circles, fan servers, esports Discords, political meme channels - these places run on "called it first" energy. Users already bet reputationally on the future. They're already staking status. But they're not staking capital in a structured way, they're not getting paid for being early, and there's no permanent liquid representation of their conviction/belief.
+            Significant forecasting activity already occurs in unstructured formats across social platforms: group chats, specialized communities, fan forums, and topic-specific channels. Participants make public predictions, stake reputation on outcomes, and establish track records within their communities. However, these predictions lack: capital backing, formalized resolution mechanisms, or liquid transferable instruments representing belief.
           </p>
           <p>
-            Bento's first layer solves that. It lets communities mint and trade Narratives like they already talk. It lets creators spin up markets instantly. It gives fans and degenerates alike an actual instrument for "I believe this will happen."
-          </p>
-
-          <h3>3.3 But Conviction Alone Doesn't Convert Into Real Money</h3>
-          <p>
-            Here's the second problem: even on the best social prediction rails, you're usually playing with 1x exposure.
-          </p>
-          <p>
-            If you "knew" something before the world did - a transfer rumor, an injury, an upcoming partnership etc, you can't meaningfully lever that information. You can't turn a $100 thesis into a $10,000 PnL unless you go to a completely different class of venue (something like Perps or meme coins).
-          </p>
-          <p>
-            So the people with the sharpest intuition can't monetize it at scale. They can only farm social clout.
-          </p>
-          <p>
-            Bento's second layer solves that. It takes the highest-signal narratives, especially those with strong, objective, externally priced probability feeds and gives traders margin access to them, at real size.
+            Bento's social layer formalizes this existing behavior by providing market infrastructure for community-driven narratives. Creators can instantiate markets matching community discourse; participants can stake capital alongside reputation; outcomes are verifiably resolved through oracle systems.
           </p>
 
-          <h3>3.4 Untapped Opportunity</h3>
+          <h3>3.3 Capital Efficiency Limitations Without Leverage</h3>
           <p>
-            The data shows massive untapped potential for prediction markets across YouTube, Reddit, and other social platforms. These opportunities represent narratives with proven engagement but no structured betting infrastructure.
+            A second structural constraint affects information monetization: most social prediction platforms offer only 1x exposure.
+          </p>
+          <p>
+            When participants possess early information (e.g., insider knowledge of personnel changes, unreleased product announcements, or emerging trends), they cannot efficiently translate this informational advantage into proportional returns. Converting a $100 conviction into materially meaningful PnL requires accessing either derivative markets or speculative assets with embedded leverage (e.g., low-cap tokens).
+          </p>
+          <p>
+            This creates a mismatch: participants with the highest information quality cannot monetize it efficiently within prediction market infrastructure. They are constrained to either: accepting linear returns on small stakes, or migrating to unrelated asset classes.
+          </p>
+          <p>
+            Bento's leverage layer addresses this by providing margin access to high-signal narratives - particularly those with robust external oracle pricing - enabling traders to scale position sizes commensurate with their conviction level.
+          </p>
+
+          <h3>3.4 Market Opportunity Quantification</h3>
+          <p>
+            Analysis of social platform engagement data (YouTube, Reddit, Twitter) reveals significant addressable market opportunity for prediction markets. High-engagement narratives in these platforms currently lack formalized prediction market infrastructure despite demonstrated user interest.
           </p>
 
           {/* Market Opportunity Data Sources - moved above Top Untapped Markets */}
@@ -273,58 +273,57 @@ export default function LitepaperPage() {
 
         {/* Core Design Philosophy */}
         <section id="design" className="mb-16">
-          <h2>4. Core Design Philosophy</h2>
-          <p>Bento is built around four principles:</p>
+          <h2>4. Design Principles</h2>
+          <p>The platform architecture is guided by four core principles:</p>
 
           <ol>
             <li>
-              <strong>Prediction is social first, financial second.</strong> People don't start forecasting because they love derivatives math. They start because they care about specific narratives (a driver, a party, a token, a brand, a rivalry, an ego story). So Bento's interface, and its economics, put social creation and narrative identity first.
+              <strong>User Engagement Precedes Financial Sophistication.</strong> Market participation is driven primarily by narrative interest rather than financial engineering expertise. Bento prioritizes low-friction market creation and social coordination interfaces, with economic incentives designed to support community-driven content generation.
             </li>
             <li>
-              <strong>Leverage is for serious conviction, not casual guessing.</strong> Once a narrative is proven to have sustained interest, identifiable resolution criteria, and an objective pricing reference from external markets, it graduates into the leveraged layer. If you're right early and you're willing to post margin you get paid like a real trader.
+              <strong>Leverage Access Requires Market Quality Thresholds.</strong> Markets qualify for leverage based on demonstrated characteristics: sustained trading interest, unambiguous resolution criteria, and external oracle price feeds. This graduation model filters for signal quality before enabling margin trading.
             </li>
             <li>
-              <strong>LP capital must be protected, compartmentalized, and yield-bearing.</strong> Liquidity providers shouldn't be volunteering to be "the house" for the entire internet's chaos with no brakes. Bento's COMB pool splits liquidity into thematic compartments (sports, politics, crypto, tech/earnings, culture, macro, etc.), each with its own utilization caps, interest curve, and emergency kill switches (risk management). Losses in "politics" should never be allowed to drain "sports."
+              <strong>Liquidity Provider Capital Requires Compartmentalized Protection.</strong> Unified liquidity pools expose LPs to uncorrelated risks across disparate categories. Bento's COMB pool allocates capital into category-specific compartments (Sports, Politics, Crypto/Macro, Culture, etc.), each with independent: utilization limits, interest rate curves, and risk management parameters. Losses in one category do not propagate to others.
             </li>
             <li>
-              <strong>Risk must be automated, transparent, and local.</strong> Instead of pretending events will move smoothly like BTC/USD candles, Bento assumes reality: binary narratives gap. Therefore the system needs liquidation logic that can close exposure without blowing up the entire book, and governance that can throttle one compartment without freezing the rest.
+              <strong>Risk Management Must Account for Binary Event Dynamics.</strong> Unlike continuously-traded assets, binary prediction markets exhibit gap risk: probabilities can shift from 20% to 95% instantaneously on information releases. The system implements: compartment-level liquidation logic, oracle-based mark-to-market to avoid orderbook cascades, and isolated circuit breakers per category.
             </li>
           </ol>
         </section>
 
         {/* System Overview */}
         <section id="system-overview" className="mb-16">
-          <h2>5. System Overview</h2>
-          <p>Bento is a two-engine protocol presented in a single app.</p>
+          <h2>5. System Architecture</h2>
+          <p>Bento operates as a dual-layer protocol within a unified interface.</p>
 
-          <h3>5.1 Two Engines, One App</h3>
+          <h3>5.1 Layer Separation and Functionality</h3>
 
           <div className="grid md:grid-cols-2 gap-6 not-prose my-6">
             <div className="bg-blue-50 dark:bg-blue-900/20 rounded-xl p-6">
-              <h4 className="text-lg font-bold mb-3">SOCIAL LAYER</h4>
+              <h4 className="text-lg font-bold mb-3">SOCIAL PREDICTION LAYER</h4>
               <ul className="space-y-2 text-sm text-gray-700 dark:text-gray-300">
-                <li>• Permissionless market creation</li>
-                <li>• Community-scale predictions (Duels)</li>
-                <li>• Entity tokens tied to people/teams/entities</li>
-                <li>• Rapid resolution via AI-augmented oracle</li>
-                <li>• Creator/Curator/Trader incentives</li>
+                <li>• Permissionless market initialization</li>
+                <li>• Binary outcome markets and entity tokens</li>
+                <li>• Peer-to-peer position taking</li>
+                <li>• Multi-tiered oracle resolution system</li>
+                <li>• Fee sharing for creators, curators, and traders</li>
               </ul>
             </div>
             <div className="bg-purple-50 dark:bg-purple-900/20 rounded-xl p-6">
-              <h4 className="text-lg font-bold mb-3">LEVERAGE LAYER</h4>
+              <h4 className="text-lg font-bold mb-3">LEVERAGED TRADING LAYER</h4>
               <ul className="space-y-2 text-sm text-gray-700 dark:text-gray-300">
-                <li>• Margin-based trading on selected narratives</li>
-                <li>• YES/NO exposure with up to 30x leverage</li>
-                <li>• Collateral from trader + COMB pool borrowing</li>
-                <li>• Oracle pricing from Polymarket/Kalshi</li>
-                <li>• Automated liquidation at compartment level</li>
+                <li>• Collateralized positions on qualified markets</li>
+                <li>• Directional exposure (YES/NO) with leverage up to 30x</li>
+                <li>• COMB pool as counterparty and liquidity source</li>
+                <li>• External oracle pricing (Polymarket/Kalshi TWAPs)</li>
+                <li>• Compartmentalized liquidation and risk controls</li>
               </ul>
             </div>
           </div>
 
           <p>
-            These engines share user identity, market surfacing, reputation systems, and UI.
-            But they <strong>do not share solvency</strong>. A glitch in the social layer doesn't wipe out liquidity in the leveraged layer. A volatility shock in leverage (e.g., "Candidate drops out") doesn't freeze social market creation.
+            The layers share: user authentication, market discovery interfaces, and reputation tracking. However, they maintain separate capital pools and risk parameters. Solvency is not shared between layers. A failure in the social prediction layer does not affect leveraged trading capital, and vice versa.
           </p>
 
           <div className="overflow-x-auto not-prose my-8">
@@ -420,77 +419,79 @@ export default function LitepaperPage() {
 
         {/* Social Trading Engine */}
         <section id="social-engine" className="mb-16">
-          <h2>6. Social Trading Engine</h2>
+          <h2>6. Social Prediction Layer: Participant Roles</h2>
 
           <div className="overflow-x-auto not-prose my-6">
-            <h3 className="text-xl font-bold mb-3">6.1 Roles</h3>
+            <h3 className="text-xl font-bold mb-3">6.1 Role Definitions and Incentives</h3>
             <table>
               <thead>
                 <tr>
                   <th>Role</th>
-                  <th>What they do</th>
-                  <th>How they earn</th>
+                  <th>Function</th>
+                  <th>Revenue Model</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Curators</strong> ("League Architects")</td>
-                  <td>Own/manage a league (UFC, F1, Premier League, Elections, etc.), maintain entity lists and standards</td>
-                  <td>Share of fees across all the markets created in their league</td>
+                  <td><strong>Curators</strong></td>
+                  <td>Manage category-level market taxonomies (e.g., UFC, F1, Premier League, Elections); maintain entity registries and market standards</td>
+                  <td>Proportional fee share from all markets within their managed category</td>
                 </tr>
                 <tr>
-                  <td><strong>Creators</strong> ("Market Architects")</td>
-                  <td>Propose specific markets, define resolution criteria and expiry</td>
-                  <td>Creator fee on volume in their markets</td>
+                  <td><strong>Creators</strong></td>
+                  <td>Initialize individual markets with defined resolution criteria, expiration parameters, and oracle specifications</td>
+                  <td>Per-market fee based on trading volume</td>
                 </tr>
                 <tr>
                   <td><strong>Traders</strong></td>
-                  <td>Back entities (long-term) and enter duels (short-term)</td>
-                  <td>PnL from markets + entity token gains</td>
+                  <td>Take positions on market outcomes; hold entity tokens for medium-term exposure</td>
+                  <td>PnL from correct predictions; capital gains from entity token appreciation</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
           <p>
-            Curators stake to win league rights and are rewarded like franchise owners: they keep the league active and high-signal. Creators get paid for launching clean, verifiable markets that people actually trade.
+            Curators compete for category management rights through staking mechanisms; revenue alignment incentivizes maintaining high-quality, actively-traded markets. Creators are compensated proportionally to the volume their markets generate, incentivizing creation of markets with verifiable outcomes and participant interest.
           </p>
 
-          <h3>6.2 Entity Tokens</h3>
-          <p>Each key entity (driver, team, politician, creator, etc.) has an <strong>Entity Token</strong>:</p>
+          <h3>6.2 Entity Token Mechanics</h3>
+          <p>Each tracked entity (athlete, team, political figure, creator, etc.) is represented by an <strong>Entity Token</strong> with the following characteristics:</p>
           <ul>
-            <li>ERC-20 style asset</li>
-            <li>Backed by a USDC pool</li>
-            <li>Minted via auction or swaps; traded on secondary markets</li>
+            <li>ERC-20 compatible fungible token</li>
+            <li>Backed by USDC liquidity pool</li>
+            <li>Initial distribution via auction; secondary trading on AMM</li>
           </ul>
-          <p>Over time, Entity Token charts become <strong>price feeds for narrative belief</strong> ("I've been long this driver all season").</p>
+          <p>Entity Token price history functions as a time-series representation of market sentiment toward that entity's performance or relevance.</p>
 
-          <h3>6.3 Market Types</h3>
+          <h3>6.3 Market Structure Taxonomy</h3>
           <ol>
             <li>
-              <strong>Binary Prediction Markets (YES/NO)</strong>
+              <strong>Binary Outcome Markets</strong>
               <ul>
+                <li>Format: YES/NO on verifiable proposition</li>
                 <li>Example: "Will Player X score ≥2 goals in tonight's match?"</li>
-                <li>YES stakes entity tokens; NO stakes USDC</li>
-                <li>Losing side's value flows to winners</li>
+                <li>Mechanism: YES positions stake entity tokens; NO positions stake USDC; losing side's capital transfers to winners</li>
               </ul>
             </li>
             <li>
-              <strong>Versus Markets (Entity vs Entity)</strong>
+              <strong>Head-to-Head Markets</strong>
               <ul>
+                <li>Format: Entity A vs Entity B comparative outcome</li>
                 <li>Example: "Team X vs Team Y – who performs better this week?"</li>
-                <li>Users back X-tokens or Y-tokens; losing side is unwound and value flows to winners</li>
+                <li>Mechanism: Each side stakes their respective entity tokens; losing entity's staked value transfers to winning side</li>
               </ul>
             </li>
             <li>
-              <strong>Continuous / Range Markets (Distribution)</strong>
+              <strong>Range/Distribution Markets</strong>
               <ul>
-                <li>Example: "Where will ETH close on Dec 31?" with discrete price buckets</li>
-                <li>Users allocate across ranges; winning bucket receives pooled stake from others</li>
+                <li>Format: Outcome falls within discrete ranges</li>
+                <li>Example: "Where will ETH close on Dec 31?" with price buckets: &lt;$2.5k, $2.5-3k, &gt;$3k</li>
+                <li>Mechanism: Participants allocate stakes across ranges; correct range captures all staked capital</li>
               </ul>
             </li>
           </ol>
-          <p>These three cover most real-world betting patterns: <strong>simple statements, head-to-head matchups, and distributions</strong>.</p>
+          <p>This taxonomy addresses the primary prediction market use cases: binary propositions, comparative contests, and probability distributions.</p>
 
           {/* Visual 4 - Market Types Breakdown */}
           <div className="not-prose my-8">
@@ -500,20 +501,20 @@ export default function LitepaperPage() {
 
         {/* Entity Tokens and Market Mechanics */}
         <section id="entity-tokens" className="mb-16">
-          <h2>7. Entity Tokens and Market Mechanics</h2>
+          <h2>7. Entity Token Economics</h2>
 
-          <h3>7.1 Token Structure</h3>
-          <p>Each entity (driver, team, athlete, fighter) has its own dedicated ERC-20 token with the following parameters:</p>
+          <h3>7.1 Token Supply Parameters</h3>
+          <p>Each entity receives a dedicated ERC-20 token with standardized supply parameters:</p>
           <ul>
-            <li><strong>Max Supply:</strong> 1,000,000,000 tokens</li>
-            <li><strong>Initial Circulating Supply:</strong> 50,000,000 tokens (5%)</li>
-            <li><strong>Locked Supply:</strong> 950,000,000 tokens (95%)</li>
+            <li><strong>Maximum Supply:</strong> 1,000,000,000 tokens (fixed)</li>
+            <li><strong>Initial Circulating Supply:</strong> 50,000,000 tokens (5% of max)</li>
+            <li><strong>Vested Supply:</strong> 950,000,000 tokens (95% of max)</li>
           </ul>
           <p>
-            When an Entity Token is launched, the initial 5% supply is sold via an auction at a total valuation of 10,000 USDC, implying a fully diluted valuation (FDV) of 200,000 USD. The 10,000 USDC raised from the auction is then added as initial liquidity to a Uniswap v4 pool to support trading.
+            <strong>Launch Mechanics:</strong> The initial 5% circulating supply is distributed via auction at a fixed raise of 10,000 USDC, establishing an initial FDV of 200,000 USDC. Auction proceeds are deployed as initial liquidity in a Uniswap v4 pool, enabling immediate secondary market trading.
           </p>
           <p>
-            The remaining 95% of the supply is locked for 7 days (1 week). After the lock period ends, this supply is gradually introduced into circulation and used to incentivize users.
+            <strong>Vesting Schedule:</strong> The remaining 95% supply is subject to a 7-day lock period. Post-lock, this supply is released gradually according to a defined emission schedule, primarily allocated to user incentives and staking rewards.
           </p>
 
           <div className="overflow-x-auto not-prose my-8">
@@ -672,37 +673,37 @@ export default function LitepaperPage() {
 
         {/* Why Leverage Is Necessary */}
         <section id="leverage-why" className="mb-16">
-          <h2>9. Why Leverage Is Necessary</h2>
+          <h2>9. Rationale for Leverage Integration</h2>
 
-          <h3>9.1 Social Conviction Without Leverage Is Capped</h3>
-          <p>If you genuinely believe in a narrative:</p>
+          <h3>9.1 Capital Efficiency Constraints in 1x Markets</h3>
+          <p>Participants with high-conviction views on narrative outcomes face capital efficiency limitations in unlevered markets. Example theses include:</p>
           <ul>
-            <li>"this player will break out,"</li>
-            <li>"this minister will resign next week,"</li>
-            <li>"this token will list,"</li>
+            <li>Athlete performance breakthroughs</li>
+            <li>Political personnel changes</li>
+            <li>Token listing or partnership announcements</li>
           </ul>
-          <p>you want to express that view with <strong>meaningful notional</strong>, not just a $10 side bet.</p>
+          <p>Expressing such views with meaningful position sizing requires capital allocation proportional to desired notional exposure. At 1x, a $10,000 conviction requires $10,000 capital commitment.</p>
 
-          <p>Today:</p>
+          <p><strong>Current Market Access:</strong></p>
           <ul>
-            <li>In <strong>crypto perps</strong>, you can 50× SOL in a few clicks.</li>
-            <li>In <strong>sports betting</strong>, you are typically stuck at 1× and constrained by book limits.</li>
-            <li>In most <strong>prediction markets</strong>, you are not only capped at 1×, but the market you want often doesn't even exist.</li>
+            <li><strong>Crypto perpetuals:</strong> Leverage up to 50x readily available on major platforms</li>
+            <li><strong>Sports betting:</strong> Typically capped at 1x with additional position size limits</li>
+            <li><strong>Prediction markets:</strong> Generally 1x with limited market coverage</li>
           </ul>
-          <p>This creates a structural problem: <strong>alpha is trapped</strong>.</p>
+          <p>This creates an information monetization gap: participants with superior information cannot efficiently translate that edge into proportional returns without migrating to unrelated asset classes.</p>
 
-          <h3>9.2 Culture Is the Largest Asset Class Without Proper Leverage</h3>
-          <p>Users already take leveraged risk across BTC, ETH, oil, FX, and equities.</p>
-          <p>But the topics that dominate human attention are:</p>
+          <h3>9.2 Narrative Markets as an Underserved Asset Class</h3>
+          <p>Leverage is readily accessible for traditional financial assets: cryptocurrencies, commodities, foreign exchange, and equities.</p>
+          <p>However, outcomes that generate significant public attention and information flow include:</p>
           <ul>
-            <li>drama and storylines, matchups and rivalries</li>
-            <li>elections and polls, firings and resignations</li>
-            <li>injuries and comebacks, breakout seasons</li>
-            <li>funding announcements, leadership changes</li>
-            <li>scandals and their outcomes</li>
+            <li>Competitive matchups and sporting outcomes</li>
+            <li>Political transitions and policy decisions</li>
+            <li>Corporate leadership changes and strategic announcements</li>
+            <li>Entertainment industry events and creator milestones</li>
+            <li>Regulatory developments and legal proceedings</li>
           </ul>
           <p>
-            This <strong>culture layer</strong> is where attention, information, and edge concentrate. Yet there is <strong>no scalable, permissionless, on-chain leverage market</strong> for this layer.
+            These narrative-driven outcomes represent high information density environments where participant edge may be substantial. Current infrastructure does not provide scalable, permissionless leverage access to this category.
           </p>
 
         </section>
@@ -711,70 +712,70 @@ export default function LitepaperPage() {
         <section id="traditional-fail" className="mb-16">
           <h2>10. Why Traditional Leverage Models Fail</h2>
 
-          <h3>10.1 The Orderbook Approach</h3>
-          <p><strong>How it works in theory:</strong> List every narrative as a perpetual contract. Traders post bids/asks, match orders.</p>
+          <h3>10.1 Orderbook-Based Architecture</h3>
+          <p><strong>Theoretical Model:</strong> Each narrative is listed as a discrete perpetual contract; traders submit limit orders creating bid/ask spreads.</p>
 
-          <p><strong>Why it fails for narrative markets:</strong></p>
+          <p><strong>Failure Modes for Narrative Markets:</strong></p>
 
-          <p><strong>1. Liquidity Fragmentation</strong></p>
+          <p><strong>1. Liquidity Fragmentation Across Instruments</strong></p>
           <ul>
-            <li>BTC/USD needs one orderbook</li>
-            <li>Narratives need thousands: "Will CEO resign?", "Will player score?", "Will bill pass?"</li>
-            <li>Market makers can't maintain 500+ books daily</li>
-            <li>Result: Wide spreads or no quotes at all</li>
+            <li>Bitcoin perpetuals consolidate liquidity into a single instrument</li>
+            <li>Narrative markets require hundreds of concurrent orderbooks: "Will CEO resign?", "Will athlete achieve milestone?", "Will legislation pass?"</li>
+            <li>Market makers cannot economically maintain deep liquidity across 500+ simultaneous low-volume books</li>
+            <li>Result: Prohibitively wide bid-ask spreads or complete absence of quoted prices</li>
           </ul>
 
-          <p><strong>2. Unhedgeable Inventory Risk</strong></p>
+          <p><strong>2. Unhedgeable Inventory Exposure</strong></p>
           <ul>
-            <li>Crypto MM hedges SOL exposure across venues instantly</li>
-            <li>Narrative MM can't hedge "Will politician withdraw by Friday?"</li>
-            <li>Every 30x position = unhedgeable tail risk</li>
-            <li>Result: MMs either refuse to quote or charge prohibitive spreads</li>
+            <li>Cryptocurrency market makers hedge inventory across multiple venues with correlated instruments</li>
+            <li>Narrative market makers have no hedging venue for binary propositions like "Will official withdraw by Friday?"</li>
+            <li>High-leverage positions (e.g., 30x) create concentrated, unhedgeable tail risk</li>
+            <li>Result: Market makers demand prohibitive spreads or decline to provide liquidity</li>
           </ul>
 
-          <p><strong>3. Cascade Liquidations</strong></p>
+          <p><strong>3. Liquidation-Induced Orderbook Cascades</strong></p>
           <ul>
-            <li>Thin books + binary outcomes = disaster</li>
-            <li>Single liquidation triggers chain reaction</li>
-            <li>Probability can gap from 20% → 95% on one news leak</li>
-            <li>Result: Complete book collapse in seconds</li>
+            <li>Thin orderbooks combined with binary event resolution create cascade risk</li>
+            <li>Single large liquidation order can exhaust available liquidity tiers</li>
+            <li>Binary news events can shift probabilities from 20% to 95% within seconds</li>
+            <li>Result: Sequential forced liquidations exhaust orderbook depth, triggering system-wide position unwinding</li>
           </ul>
 
-          <h3>10.2 The Single Pool Approach (CDP Model)</h3>
-          <p><strong>How it works in theory:</strong> One USDC pool backs all markets. Traders borrow, pool takes other side.</p>
+          <h3>10.2 Unified Pool Architecture (CDP Model)</h3>
+          <p><strong>Theoretical Model:</strong> A single USDC pool backs all markets; traders borrow against collateral, with the pool acting as counterparty.</p>
 
-          <p><strong>Why it fails for diverse narratives:</strong></p>
+          <p><strong>Failure Modes for Narrative Market Application:</strong></p>
 
-          <p><strong>1. Correlated Systemic Risk</strong></p>
+          <p><strong>1. Undifferentiated Systemic Exposure</strong></p>
           <ul>
-            <li>Single pool exposed to all categories simultaneously</li>
-            <li>Politics disaster + sports upset + tech leak = pool liquidation</li>
-            <li>No firebreaks between risk types</li>
-            <li>Result: One bad night nukes entire protocol</li>
+            <li>Single pool simultaneously exposed to uncorrelated categories</li>
+            <li>Concurrent adverse outcomes across Politics, Sports, and Technology can exhaust pool capital</li>
+            <li>No isolation barriers between risk types</li>
+            <li>Result: System-wide insolvency from compounded category-specific losses</li>
           </ul>
 
-          <p><strong>2. No Risk Differentiation</strong></p>
+          <p><strong>2. Inability to Calibrate Risk Parameters by Category</strong></p>
           <ul>
-            <li>Politics: Can gap 5% → 90% on single tweet</li>
-            <li>Sports: Generally follows expected distributions</li>
-            <li>Crypto: 24/7 with deep external liquidity</li>
-            <li>Result: Volatile categories poison stable ones</li>
+            <li>Politics: Probability distributions can shift from 5% to 90% on single information releases</li>
+            <li>Sports: Generally exhibit smoother probability distributions aligned with pre-event fundamentals</li>
+            <li>Crypto: Continuous 24/7 trading with deep external liquidity for hedging</li>
+            <li>Result: High-volatility categories impose excessive risk on low-volatility category participants</li>
           </ul>
 
-          <p><strong>3. Cross-Subsidization Death Spiral</strong></p>
+          <p><strong>3. Adverse Selection Through Cross-Subsidization</strong></p>
           <ul>
-            <li>Profitable sports constantly pays for unprofitable politics</li>
-            <li>Good LPs leave when forced to subsidize bad risks</li>
-            <li>Only risk-seekers remain</li>
-            <li>Result: Race to the bottom in LP quality</li>
+            <li>Profitable categories continuously subsidize losses in unprofitable categories</li>
+            <li>Risk-averse LPs exit when returns do not compensate for blended risk exposure</li>
+            <li>Pool composition shifts toward risk-seeking capital</li>
+            <li>Result: Capital quality degradation and increased system fragility</li>
           </ul>
 
-          <p><strong>4. No Recovery Mechanism</strong></p>
+          <p><strong>4. Absence of Isolated Recovery Paths</strong></p>
           <ul>
-            <li>Major drawdown = system freeze</li>
-            <li>Options: Dilute LPs, halt withdrawals, or die</li>
-            <li>No gradual healing possible</li>
-            <li>Result: Single bad event kills protocol</li>
+            <li>Significant drawdown triggers platform-wide liquidity constraints</li>
+            <li>Recovery options: LP dilution, withdrawal restrictions, or system shutdown</li>
+            <li>No mechanism for category-specific capital replenishment</li>
+            <li>Result: Single category failure can render entire platform insolvent</li>
           </ul>
 
           <div className="overflow-x-auto not-prose my-8">
@@ -1024,17 +1025,16 @@ Equity at liquidation E = 485 - 480 = 5 (≤ 5.0505 threshold)</code></pre>
             <li>150 USDC in Culture</li>
           </ul>
 
-          <h3>12.2 Why Compartmentalization Matters</h3>
+          <h3>12.2 Rationale for Compartmentalization</h3>
           <p>
-            Traditional single-pool models concentrate systemic risk unacceptably for narrative markets where information
-            can reprice outcomes from 20% to 99% instantly. Bento's compartmentalized approach ensures that:
+            Unified pool architectures expose LPs to correlated systemic risk across uncorrelated event categories. In narrative markets, information releases can shift outcome probabilities from 20% to 99% within minutes. Compartmentalization provides:
           </p>
 
           <ul>
-            <li>Sports disasters don't affect Politics liquidity</li>
-            <li>Each vertical has appropriate risk controls</li>
-            <li>LPs get diversified but isolated exposure</li>
-            <li>One bad night cannot nuke the entire protocol</li>
+            <li>Isolated risk containment: Losses in Sports do not reduce Politics compartment capital</li>
+            <li>Category-specific parameter calibration: Each vertical maintains risk controls appropriate to its volatility profile</li>
+            <li>Diversified exposure without cross-contamination: LPs gain exposure across categories without forcing loss socialization</li>
+            <li>Bounded failure domains: Single category insolvency does not trigger platform-wide capital depletion</li>
           </ul>
         </section>
 
@@ -1199,16 +1199,17 @@ Equity at liquidation E = 485 - 480 = 5 (≤ 5.0505 threshold)</code></pre>
             <RevenueAllocationClient />
           </div>
 
-          <h3>16.3 Creator Economy</h3>
+          <h3>16.3 Creator Participation Economics</h3>
           <p>
-            Top creators can earn significant income from market volume. Elite creators managing 200 high-volume
-            markets can generate over $100,000 monthly. Curators of major leagues (like NFL or Premier League)
-            earn proportional fees from all markets in their vertical.
+            <strong>Potential Creator Revenue:</strong> Assuming sustained volume growth, active creators managing high-liquidity markets may generate material fee income. Revenue scales with number of markets created, average volume per market, and fee tier. Curator fees accrue proportionally across all markets within managed categories.
+          </p>
+          <p>
+            <strong>Note:</strong> Actual creator earnings depend on: market participation rates, competitive dynamics among creators, and overall platform volume - which remain uncertain pre-launch.
           </p>
 
           <div className="overflow-x-auto not-prose my-6">
-            <h4 className="text-lg font-bold mb-3">Projected Economics</h4>
-            <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">Based on capturing 0.5% of Polymarket's $1B weekly volume:</p>
+            <h4 className="text-lg font-bold mb-3">Illustrative Economics Scenario</h4>
+            <p className="text-sm text-gray-600 dark:text-gray-400 mb-3"><strong>Assumption:</strong> Considering a TVL of $15M at 20% utilization - 3M net OI and 5M Daily volume. <strong>Caveat:</strong> Actual market share, volume, and fee realization may differ materially.</p>
             <table>
               <thead>
                 <tr>
@@ -1221,57 +1222,63 @@ Equity at liquidation E = 485 - 480 = 5 (≤ 5.0505 threshold)</code></pre>
               <tbody>
                 <tr>
                   <td>Volume</td>
-                  <td>$7M</td>
-                  <td>$210M</td>
-                  <td>$2.56B</td>
+                  <td>$5M</td>
+                  <td>$150M</td>
+                  <td>$1.8B</td>
                 </tr>
                 <tr>
-                  <td>Borrow Fees (15% avg)</td>
-                  <td>$75k</td>
-                  <td>$2.25M</td>
-                  <td>$27.4M</td>
+                  <td>Borrow Fees (on 3M utilisation)</td>
+                  <td>$1,400</td>
+                  <td>$42,000</td>
+                  <td>$510,000</td>
                 </tr>
                 <tr>
-                  <td>Trading Fees (0.3% avg)</td>
-                  <td>$21k</td>
-                  <td>$630k</td>
-                  <td>$7.7M</td>
+                  <td>Trading Fees (0.2% avg)</td>
+                  <td>$10,000</td>
+                  <td>$300,000</td>
+                  <td>$3,650,000</td>
                 </tr>
                 <tr>
                   <td>Total Revenue</td>
-                  <td>$96k</td>
-                  <td>$2.88M</td>
-                  <td>$35M</td>
+                  <td>$11,400</td>
+                  <td>$342,000</td>
+                  <td>$4.16M</td>
                 </tr>
                 <tr>
                   <td>LP Distribution (60%)</td>
-                  <td>$57.6k</td>
-                  <td>$1.73M</td>
-                  <td>$21M</td>
+                  <td>$6,840</td>
+                  <td>$205,200</td>
+                  <td>$2.496M</td>
                 </tr>
               </tbody>
             </table>
-            <p className="text-sm text-gray-600 dark:text-gray-400 mt-3"><strong>LP Returns:</strong> With $100M TVL, LPs earn ~20% base APY before trader losses</p>
+            <p className="text-sm text-gray-600 dark:text-gray-400 mt-3">
+              <strong>LP Returns (Illustrative):</strong> With $15M TVL, LP distribution = 60%, resulting in Net APR ~ 30% (before accounting for trader PnL).
+              <br/><strong>Disclaimers:</strong> (1) Actual APY depends on realized fee revenue, utilization rates, and trader win/loss outcomes; (2) LP returns may be negative if trader PnL is substantially positive; (3) These projections should not be construed as investment advice or guaranteed returns.
+            </p>
           </div>
         </section>
 
         {/* Conclusion */}
         <section id="conclusion" className="mb-16">
-          <h2>17. Conclusion</h2>
+          <h2>17. Summary</h2>
           <p>
-            Bento transforms prediction markets from static betting into a dynamic ecosystem where:
+            Bento addresses structural limitations in current prediction market infrastructure by integrating social market creation with compartmentalized leverage provision. The architecture aims to enable:
           </p>
 
           <ul>
-            <li>Social meets leverage in one seamless experience</li>
-            <li>Creators earn from quality content</li>
-            <li>LPs profit from sustainable yield</li>
-            <li>Traders access culture with real leverage</li>
+            <li>Permissionless market creation for long-tail narratives with verifiable outcomes</li>
+            <li>Revenue sharing mechanisms that incentivize high-quality market curation and creation</li>
+            <li>Isolated liquidity compartments that prevent cross-category risk contagion</li>
+            <li>Leverage access calibrated to market quality and category volatility characteristics</li>
           </ul>
 
           <p>
-            The dual-layer architecture, compartmentalized risk, and aligned incentives create a flywheel that
-            benefits all participants while protecting the system from cascade failures that plague traditional platforms.
+            The dual-layer design separates social prediction activity from leveraged trading capital, while compartmentalization isolates LP risk by category. Oracle-based pricing and settlement reduce manipulation surface area relative to internal orderbook models. Dynamic risk parameters (leverage caps, circuit breakers, ADL) provide category-specific protections against binary event gap risk.
+          </p>
+
+          <p>
+            <strong>Forward-Looking Statement:</strong> System performance depends on: participant adoption, oracle reliability, appropriate risk parameter calibration, and market dynamics that remain uncertain pre-launch. The architecture presented represents design intent; actual implementation and outcomes may differ.
           </p>
         </section>
       </article>

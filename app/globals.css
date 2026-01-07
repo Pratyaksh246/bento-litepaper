@@ -60,8 +60,34 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    /* Dark mode colors */
+    --bg-primary: #0a0a0a;
+    --bg-white: #1a1a1a;
+    --bg-secondary: #1a1a1a;
+    --bg-tertiary: #2a2a2a;
+
+    --text-primary: rgba(255, 255, 255, 0.95);
+    --text-secondary: rgba(255, 255, 255, 0.75);
+    --text-tertiary: rgba(255, 255, 255, 0.55);
+
+    --border-light: rgba(255, 255, 255, 0.08);
+    --border-medium: rgba(255, 255, 255, 0.12);
+    --border-strong: rgba(255, 255, 255, 0.16);
+    --border-default: rgba(255, 255, 255, 0.12);
+    --border-subtle: rgba(255, 255, 255, 0.04);
+
+    --hover-bg: rgba(255, 255, 255, 0.08);
+    --active-bg: rgba(255, 255, 255, 0.12);
+    --active-strong: rgba(255, 255, 255, 0.95);
+
+    --accent-green: #3dda14;
+    --accent-green-light: rgba(61, 218, 20, 0.15);
+
+    /* Legacy variables */
+    --background: var(--bg-primary);
+    --foreground: var(--text-primary);
+    --card-bg: var(--bg-secondary);
+    --border-color: var(--border-default);
   }
 }
 
@@ -161,25 +187,25 @@ table {
 }
 
 table thead {
-  background-color: #f8f8f8;
+  background-color: var(--bg-tertiary);
 }
 
 table th {
   text-align: left;
   padding: 10px 12px;
   font-weight: 600;
-  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+  border-bottom: 2px solid var(--border-medium);
   color: var(--text-primary);
 }
 
 table td {
   padding: 8px 12px;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  border-bottom: 1px solid var(--border-light);
   color: var(--text-secondary);
 }
 
 table tbody tr:hover {
-  background-color: rgba(0, 0, 0, 0.02);
+  background-color: var(--hover-bg);
 }
 
 table .number {
